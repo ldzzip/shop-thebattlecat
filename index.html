@@ -180,7 +180,7 @@
           <span>🎵</span>
           <span>TikTok</span>
         </a>
-        <a id="socialFacebookLink" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1.5">
+        <a id="socialFacebookLink" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1.5">
           <span>📘</span>
           <span>Facebook</span>
         </a>
@@ -221,7 +221,7 @@
             <span>💬</span>
             <span>Zalo</span>
           </a>
-          <a id="modalFacebookBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+          <a id="modalFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
             <span>📘</span>
             <span>Facebook</span>
           </a>
@@ -290,16 +290,17 @@
   </div>
 
   <script>
-    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v2';
+    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v3';
     const ZALO_PHONE = '0357754073';
     const ZALO_DEFAULT_URL = `https://zalo.me/${ZALO_PHONE}`;
+    const FACEBOOK_DEFAULT_URL = 'https://www.facebook.com/share/1FNR3V4ZDa/';
     const TIKTOK_DEFAULT_URL = 'https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH';
 
     const DEFAULT_BIO_CONFIG = {
       shopName: 'SHOP CAT FOOD',
       shopBio: 'Uy tín • Nhanh chóng • Hỗ trợ 24/7',
       zaloUrl: ZALO_DEFAULT_URL,
-      fbUrl: TIKTOK_DEFAULT_URL,
+      fbUrl: FACEBOOK_DEFAULT_URL,
       tiktokUrl: TIKTOK_DEFAULT_URL,
       prices: [
         { pack: 'Gói 45k Cat Food', price: '5.000đ', tag: 'Phổ biến' },
@@ -359,7 +360,7 @@
       document.getElementById('displayShopBio').textContent = bioConfig.shopBio;
 
       const zaloHref = normalizeZaloHref(bioConfig.zaloUrl);
-      const fbHref = (bioConfig.fbUrl || '').trim() || TIKTOK_DEFAULT_URL;
+      const fbHref = (bioConfig.fbUrl || '').trim() || FACEBOOK_DEFAULT_URL;
       const tiktokHref = (bioConfig.tiktokUrl || '').trim() || TIKTOK_DEFAULT_URL;
 
       ['socialZaloLink', 'modalZaloBtn'].forEach(id => {
@@ -438,7 +439,7 @@
       bioConfig.shopName = document.getElementById('adminShopName').value.trim() || DEFAULT_BIO_CONFIG.shopName;
       bioConfig.shopBio = document.getElementById('adminShopBio').value.trim() || DEFAULT_BIO_CONFIG.shopBio;
       bioConfig.zaloUrl = normalizeZaloHref(document.getElementById('adminZaloUrl').value);
-      bioConfig.fbUrl = document.getElementById('adminFbUrl').value.trim() || TIKTOK_DEFAULT_URL;
+      bioConfig.fbUrl = document.getElementById('adminFbUrl').value.trim() || FACEBOOK_DEFAULT_URL;
       bioConfig.tiktokUrl = document.getElementById('adminTiktokUrl').value.trim() || TIKTOK_DEFAULT_URL;
 
       const rawLines = document.getElementById('adminPricesText').value.split('\n').map(l => l.trim()).filter(Boolean);

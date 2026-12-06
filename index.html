@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Shop Cat Food & Mini Game - The Battle Cats</title>
+  <title>Shop Cat Food - The Battle Cats</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +25,7 @@
     body {
       font-family: 'M PLUS Rounded 1c', sans-serif;
       background-color: #1e1b18;
-      background-image: 
+      background-image:
         radial-gradient(#3b332b 2px, transparent 2px),
         radial-gradient(#2c2620 2px, #1e1b18 2px);
       background-size: 32px 32px;
@@ -60,85 +61,12 @@
       box-shadow: 0 1px 0 #000000;
     }
 
-    .bc-btn:disabled {
-      opacity: 0.55;
-      cursor: not-allowed;
-      filter: grayscale(0.4);
-    }
-
-    .bc-text-outline {
-      text-shadow:
-        -2px -2px 0 #000,
-         2px -2px 0 #000,
-        -2px  2px 0 #000,
-         2px  2px 0 #000,
-         0px  3px 0 #000;
-    }
-
-    .ticket-bg {
-      background: repeating-conic-gradient(
-        from 0deg at 50% 58%,
-        #ffd43b 0deg 15deg,
-        #fcc419 15deg 30deg
-      );
-      position: relative;
-    }
-
     .bio-sunburst {
       background: repeating-conic-gradient(
         from 0deg at 50% 50%,
         #f59f00 0deg 18deg,
         #fab005 18deg 36deg
       );
-    }
-
-    .ticket-notch-left, .ticket-notch-right {
-      position: absolute;
-      top: 44%;
-      width: 28px;
-      height: 28px;
-      background-color: #1e1b18;
-      border: 4px solid #000;
-      border-radius: 50%;
-      z-index: 20;
-    }
-    .ticket-notch-left { left: -18px; }
-    .ticket-notch-right { right: -18px; }
-
-    .scratch-slot {
-      position: relative;
-      border: 4px solid #000000;
-      box-shadow: inset 0 4px 8px rgba(0,0,0,0.25), 0 4px 0 #000000;
-      background: radial-gradient(circle at 30% 30%, #ffffff, #fff3bf);
-      overflow: hidden;
-      touch-action: none;
-    }
-
-    .scratch-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      cursor: crosshair;
-      z-index: 10;
-      transition: opacity 0.25s ease-out;
-    }
-
-    @keyframes winPulse {
-      0%, 100% {
-        transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.8), 0 4px 0 #000;
-      }
-      50% {
-        transform: scale(1.06);
-        box-shadow: 0 0 20px 6px rgba(255, 215, 0, 0.95), 0 4px 0 #000;
-      }
-    }
-
-    .slot-winner {
-      animation: winPulse 0.85s infinite ease-in-out;
-      border-color: #e03131 !important;
-      background: radial-gradient(circle, #fff9db 0%, #ffe066 100%) !important;
     }
 
     @keyframes floatCat {
@@ -157,15 +85,6 @@
       animation: screenFadeIn 0.24s ease-out forwards;
     }
 
-    @keyframes stampSlam {
-      0% { transform: scale(2.2) rotate(-12deg); opacity: 0; }
-      70% { transform: scale(0.95) rotate(-2deg); opacity: 1; }
-      100% { transform: scale(1) rotate(0deg); opacity: 1; }
-    }
-    .stamp-animate {
-      animation: stampSlam 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-    }
-
     @keyframes toastFade {
       0% { opacity: 0; transform: translate(-50%, 10px); }
       15% { opacity: 1; transform: translate(-50%, 0); }
@@ -175,25 +94,16 @@
     .toast-popup {
       animation: toastFade 2.2s ease forwards;
     }
-
-    #confettiCanvas {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 60;
-    }
   </style>
 </head>
 <body class="flex flex-col items-center justify-center py-4 px-3 sm:py-6">
-
-  <canvas id="confettiCanvas"></canvas>
 
   <div id="globalToast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 bg-black text-yellow-300 border-2 border-yellow-300 px-4 py-2 rounded-full text-xs font-black z-50 shadow-lg whitespace-nowrap">
     Thông báo
   </div>
 
   <!-- =========================================================
-       MÀN HÌNH 1: TRANG LINK BIO CHÍNH
+       MÀN HÌNH CHÍNH: TRANG LINK BIO
        ========================================================= -->
   <section id="bioScreen" class="w-full max-w-md screen-active z-10">
     <div class="bc-box bg-amber-50 rounded-3xl overflow-hidden mb-4">
@@ -201,9 +111,9 @@
         <span class="bg-black/85 text-yellow-300 text-[10px] font-black px-2.5 py-1 rounded-full border border-yellow-300/60 tracking-wider uppercase">
           🐾 Nyanko Official Bio
         </span>
-        <button id="bioSoundBtn" aria-label="Bật/Tắt âm thanh" class="bc-box-sm bg-white text-black w-8 h-8 rounded-xl flex items-center justify-center text-sm font-black active:translate-y-0.5">
-          🔊
-        </button>
+        <span class="bg-white/95 text-black text-[10px] font-black px-2.5 py-1 rounded-full border-2 border-black">
+          Zalo: 0357754073
+        </span>
       </div>
 
       <div class="px-4 pb-5 pt-0 text-center relative">
@@ -222,7 +132,7 @@
         </div>
 
         <h1 id="displayShopName" class="mt-3 text-xl sm:text-2xl font-black text-neutral-900 tracking-tight uppercase leading-tight">
-          SHOP CAT FOOD & MINI GAME
+          SHOP CAT FOOD
         </h1>
         <p id="displayShopBio" class="mt-1 text-xs sm:text-sm font-extrabold text-amber-800 bg-amber-200/80 border-2 border-black/15 inline-block px-3 py-1 rounded-full">
           Uy tín • Nhanh chóng • Hỗ trợ 24/7
@@ -230,8 +140,8 @@
       </div>
     </div>
 
-    <div class="space-y-3.5 mb-4">
-      <button id="openTopupBtn" class="w-full bc-btn bg-gradient-to-b from-amber-300 via-yellow-400 to-amber-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left group">
+    <div class="mb-4">
+      <button id="openTopupBtn" class="w-full bc-btn bg-gradient-to-b from-amber-300 via-yellow-400 to-amber-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
         <div class="flex items-center gap-3">
           <div class="w-12 h-12 sm:w-14 sm:h-14 bg-white border-3 border-black rounded-xl flex items-center justify-center p-1.5 flex-shrink-0 shadow-sm">
             <svg viewBox="0 0 64 64" class="w-full h-full">
@@ -260,33 +170,6 @@
           ➜
         </div>
       </button>
-
-      <!-- Đã tắt nút event cào thẻ -->
-      <button id="openMiniGameBtn" class="hidden w-full bc-btn bg-gradient-to-b from-red-500 to-red-600 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left relative overflow-visible">
-        <span class="absolute -top-2.5 right-3 bg-lime-400 text-black text-[11px] font-black px-2.5 py-0.5 rounded-full border-2 border-black shadow uppercase tracking-wider animate-bounce">
-          🔥 HOT • MIỄN PHÍ
-        </span>
-
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 sm:w-14 sm:h-14 bg-yellow-300 border-3 border-black rounded-xl flex items-center justify-center text-2xl sm:text-3xl flex-shrink-0 shadow-sm">
-            🎟️
-          </div>
-          <div>
-            <div class="inline-block bg-yellow-300 text-black text-[10px] font-black px-2 py-0.5 rounded border border-black uppercase tracking-wider mb-0.5">
-              1 Lượt / Người
-            </div>
-            <div class="text-base sm:text-lg font-black text-white bc-text-outline leading-tight">
-              MINI GAME: CÀO THẺ TRÚNG 666K CAT FOOD
-            </div>
-            <div id="bioGameStatusHint" class="text-xs font-extrabold text-yellow-200 mt-0.5">
-              Chạm để cào 3 ô may mắn ngay!
-            </div>
-          </div>
-        </div>
-        <div class="w-8 h-8 bg-yellow-300 border-2 border-black text-black rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
-          ➜
-        </div>
-      </button>
     </div>
 
     <div class="bc-box-sm bg-neutral-900 rounded-2xl p-3">
@@ -311,96 +194,297 @@
   </section>
 
   <!-- =========================================================
-       MÀN HÌNH 2: MINI GAME CÀO THẺ CAT FOOD (ĐÃ TẮT)
+       MODAL 1: BẢNG GIÁ NẠP CAT FOOD & LIÊN HỆ AD
        ========================================================= -->
-  <section id="gameScreen" class="hidden w-full max-w-lg z-10">
-    <header class="w-full flex items-center justify-between gap-2 mb-3">
-      <button id="backToBioBtn" class="bc-btn bg-white text-black font-black text-xs sm:text-sm px-3 py-2 rounded-xl flex items-center gap-1.5 flex-shrink-0">
-        <span>⬅</span>
-        <span>Quay lại Bio</span>
-      </button>
-
-      <div class="bc-box-sm bg-neutral-900 text-white rounded-xl px-2.5 py-1 flex items-center gap-2">
-        <div class="w-6 h-6 flex-shrink-0">
-          <svg viewBox="0 0 64 64" class="w-full h-full">
-            <ellipse cx="32" cy="48" rx="24" ry="9" fill="#d97706" stroke="#000" stroke-width="4"/>
-            <rect x="8" y="20" width="48" height="28" fill="#fbbf24" stroke="#000" stroke-width="4"/>
-            <ellipse cx="32" cy="20" rx="24" ry="9" fill="#fde047" stroke="#000" stroke-width="4"/>
-          </svg>
+  <div id="topupModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
+    <div class="bg-amber-50 bc-box rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 relative screen-active">
+      <div class="flex items-center justify-between border-b-3 border-black pb-3 mb-3.5">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">🥫</span>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">BẢNG GIÁ NẠP CAT FOOD</h3>
+            <p class="text-[11px] font-extrabold text-amber-800 mt-0.5">Nạp sạch • An toàn • Không khóa acc</p>
+          </div>
         </div>
-        <div>
-          <div class="text-[9px] font-extrabold uppercase text-amber-300 leading-none">Trúng Thưởng</div>
-          <div id="totalCatFood" class="text-sm sm:text-base font-black text-white leading-tight">0</div>
-        </div>
+        <button id="closeTopupModalBtn" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
+          ✕
+        </button>
       </div>
 
-      <button id="soundToggleBtn" aria-label="Bật/Tắt âm thanh" class="bc-btn bg-white text-black font-black w-9 h-9 rounded-xl flex items-center justify-center text-base flex-shrink-0">
-        🔊
-      </button>
-    </header>
+      <div id="priceListContainer" class="space-y-2.5 mb-4"></div>
 
-    <main class="w-full">
-      <div class="ticket-bg bc-box rounded-3xl p-4 sm:p-5 relative overflow-visible">
-        <div class="ticket-notch-left hidden sm:block"></div>
-        <div class="ticket-notch-right hidden sm:block"></div>
+      <div class="bg-yellow-200 border-3 border-black rounded-2xl p-3 text-center">
+        <div class="text-xs font-black text-neutral-900 uppercase mb-2 leading-snug">
+          👇 CHỌN KÊNH NHẮN TIN CHO AD ĐỂ LÊN ĐƠN 👇
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <a id="modalZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>💬</span>
+            <span>Zalo</span>
+          </a>
+          <a id="modalFacebookBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>📘</span>
+            <span>Facebook</span>
+          </a>
+          <a id="modalTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>🎵</span>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
 
-        <div id="secretTitleHeader" class="bg-red-600 bc-box-sm rounded-2xl px-3 py-2.5 mb-3.5 relative flex items-center justify-between cursor-pointer">
-          <div class="flex items-center gap-2.5">
-            <div class="w-12 h-12 sm:w-14 sm:h-14 animate-float-cat flex-shrink-0">
-              <svg viewBox="0 0 100 100" class="w-full h-full">
-                <path d="M18 42 L22 14 L40 28 Q50 26 60 28 L78 14 L82 42 Q90 58 84 74 Q74 88 50 88 Q26 88 16 74 Q10 58 18 42 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linejoin="round"/>
-                <circle cx="36" cy="54" r="4.5" fill="#000000"/>
-                <circle cx="64" cy="54" r="4.5" fill="#000000"/>
-                <path d="M41 64 Q45.5 71 50 64 Q54.5 71 59 64" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <div>
-              <div class="inline-block bg-yellow-300 text-black text-[10px] sm:text-xs font-black px-2 py-0.5 rounded-md border-2 border-black uppercase tracking-wider mb-0.5">
-                ★ Sự Kiện Giới Hạn ★
-              </div>
-              <h2 class="text-xl sm:text-2xl font-black text-white bc-text-outline tracking-tight leading-none">
-                VÉ CÀO CAT FOOD
-              </h2>
-            </div>
-          </div>
+  <!-- =========================================================
+       MODAL 2: BẢNG CÀI ĐẶT ADMIN BÍ MẬT (BẤM 7 LẦN LOGO)
+       ========================================================= -->
+  <div id="adminModal" class="hidden fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-3">
+    <div class="bg-neutral-900 text-white border-4 border-yellow-400 rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b-2 border-neutral-700 pb-3 mb-3.5">
+        <h3 class="text-base sm:text-lg font-black text-yellow-300 flex items-center gap-2">
+          <span>⚙️</span>
+          <span>CÀI ĐẶT ADMIN (CHỦ SHOP)</span>
+        </h3>
+        <button id="closeAdminModalBtn" class="bg-neutral-700 hover:bg-neutral-600 text-white w-8 h-8 rounded-xl font-black">
+          ✕
+        </button>
+      </div>
 
-          <div class="bg-amber-100 border-2 border-black rounded-xl px-2.5 py-1 text-right shadow-sm">
-            <div class="text-[9px] font-extrabold text-neutral-600 uppercase">Lượt Chơi</div>
-            <div id="turnStatusText" class="text-xs font-black text-red-600">1 LẦN</div>
-          </div>
+      <div class="space-y-3 text-xs">
+        <div>
+          <label class="block font-extrabold text-yellow-300 mb-1">Tên Shop / Kênh Bio:</label>
+          <input id="adminShopName" type="text" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-yellow-400 outline-none" />
         </div>
 
-        <div class="bg-amber-50/95 bc-box-sm rounded-2xl p-2.5 sm:p-3 mb-4">
-          <div class="flex items-center justify-between mb-2 px-1">
-            <span class="text-xs font-black uppercase text-neutral-800 tracking-wide">
-              🎯 Trúng 3 hình giống nhau để nhận quà!
-            </span>
-            <span class="text-[11px] font-extrabold text-red-600 bg-red-100 border border-red-400 px-2 py-0.5 rounded-full">
-              9 Giải Lớn
-            </span>
+        <div>
+          <label class="block font-extrabold text-yellow-300 mb-1">Mô tả ngắn:</label>
+          <input id="adminShopBio" type="text" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-yellow-400 outline-none" />
+        </div>
+
+        <div>
+          <label class="block font-extrabold text-sky-400 mb-1">Link / Số Zalo (VD: https://zalo.me/0357754073):</label>
+          <input id="adminZaloUrl" type="text" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-sky-400 outline-none" />
+        </div>
+
+        <div>
+          <label class="block font-extrabold text-blue-400 mb-1">Link Facebook / Messenger:</label>
+          <input id="adminFbUrl" type="url" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-blue-400 outline-none" />
+        </div>
+
+        <div>
+          <label class="block font-extrabold text-pink-400 mb-1">Link TikTok:</label>
+          <input id="adminTiktokUrl" type="url" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-pink-400 outline-none" />
+        </div>
+
+        <div>
+          <label class="block font-extrabold text-amber-300 mb-1">
+            Bảng giá nạp (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
+          </label>
+          <textarea id="adminPricesText" rows="6" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-amber-400 outline-none leading-relaxed"></textarea>
+        </div>
+
+        <button id="saveAdminSettingsBtn" class="w-full bg-yellow-400 text-black font-black text-sm py-3 rounded-2xl border-2 border-black shadow-lg active:translate-y-0.5">
+          💾 LƯU CÀI ĐẶT
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v2';
+    const ZALO_PHONE = '0357754073';
+    const ZALO_DEFAULT_URL = `https://zalo.me/${ZALO_PHONE}`;
+    const TIKTOK_DEFAULT_URL = 'https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH';
+
+    const DEFAULT_BIO_CONFIG = {
+      shopName: 'SHOP CAT FOOD',
+      shopBio: 'Uy tín • Nhanh chóng • Hỗ trợ 24/7',
+      zaloUrl: ZALO_DEFAULT_URL,
+      fbUrl: TIKTOK_DEFAULT_URL,
+      tiktokUrl: TIKTOK_DEFAULT_URL,
+      prices: [
+        { pack: 'Gói 45k Cat Food', price: '5.000đ', tag: 'Phổ biến' },
+        { pack: 'Gói 100k Cat Food', price: '10.000đ', tag: 'Tiết kiệm' },
+        { pack: 'Gói 150k Cat Food', price: '15.000đ', tag: 'Best Seller 🔥' },
+        { pack: 'Gói 222k Cat Food', price: '20.000đ', tag: 'ưu đãi' },
+        { pack: 'Gói 666k cat Food', price: '50.000đ', tag: 'siu rẻ' },
+        { pack: '1111k Cat Food + 99tr XP', price: '100.000đ', tag: 'VIP 👑' }
+      ]
+    };
+
+    let bioConfig = {
+      ...DEFAULT_BIO_CONFIG,
+      prices: DEFAULT_BIO_CONFIG.prices.map(p => ({ ...p }))
+    };
+
+    function normalizeZaloHref(val) {
+      const trimmed = (val || '').trim();
+      if (!trimmed) return ZALO_DEFAULT_URL;
+      const digitsOnly = trimmed.replace(/\D/g, '');
+      if (/^0\d{8,11}$/.test(digitsOnly) && !trimmed.startsWith('http')) {
+        return `https://zalo.me/${digitsOnly}`;
+      }
+      return trimmed;
+    }
+
+    function loadBioConfig() {
+      try {
+        const raw = localStorage.getItem(BIO_CONFIG_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          bioConfig = {
+            ...DEFAULT_BIO_CONFIG,
+            ...parsed,
+            prices: Array.isArray(parsed.prices) && parsed.prices.length > 0
+              ? parsed.prices
+              : DEFAULT_BIO_CONFIG.prices.map(p => ({ ...p }))
+          };
+        }
+      } catch (e) {
+        console.warn('Lỗi đọc cấu hình Bio:', e);
+      }
+      applyBioConfigToUI();
+    }
+
+    function saveBioConfig() {
+      try {
+        localStorage.setItem(BIO_CONFIG_KEY, JSON.stringify(bioConfig));
+      } catch (e) {
+        console.warn('Lỗi lưu cấu hình Bio:', e);
+      }
+      applyBioConfigToUI();
+    }
+
+    function applyBioConfigToUI() {
+      document.getElementById('displayShopName').textContent = bioConfig.shopName;
+      document.getElementById('displayShopBio').textContent = bioConfig.shopBio;
+
+      const zaloHref = normalizeZaloHref(bioConfig.zaloUrl);
+      const fbHref = (bioConfig.fbUrl || '').trim() || TIKTOK_DEFAULT_URL;
+      const tiktokHref = (bioConfig.tiktokUrl || '').trim() || TIKTOK_DEFAULT_URL;
+
+      ['socialZaloLink', 'modalZaloBtn'].forEach(id => {
+        document.getElementById(id).href = zaloHref;
+      });
+      ['socialFacebookLink', 'modalFacebookBtn'].forEach(id => {
+        document.getElementById(id).href = fbHref;
+      });
+      ['socialTiktokLink', 'modalTiktokBtn'].forEach(id => {
+        document.getElementById(id).href = tiktokHref;
+      });
+
+      const listContainer = document.getElementById('priceListContainer');
+      listContainer.innerHTML = bioConfig.prices.map(item => `
+        <div class="bg-white border-3 border-black rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-3 shadow-[0_3px_0_#000]">
+          <div class="min-w-0">
+            <div class="text-sm sm:text-[15px] font-black text-neutral-900 leading-snug">${escapeHtml(item.pack)}</div>
+            ${item.tag ? `<span class="inline-block bg-amber-200 text-amber-950 text-[11px] font-black px-2.5 py-0.5 rounded-md border border-amber-500/50 mt-1">${escapeHtml(item.tag)}</span>` : ''}
           </div>
+          <div class="bg-red-600 text-white font-black text-sm sm:text-[15px] px-3.5 py-1.5 rounded-xl border-2 border-black flex-shrink-0 shadow-[0_2px_0_#000]">
+            ${escapeHtml(item.price)}
+          </div>
+        </div>
+      `).join('');
+    }
 
-          <div class="grid grid-cols-3 gap-2">
-            <div class="bg-gradient-to-b from-yellow-200 to-amber-300 border-2 border-black rounded-xl p-1.5 sm:p-2 text-center relative shadow-sm">
-              <div class="bg-red-600 text-white text-[10px] font-black rounded-md py-0.5 px-1 border border-black mb-1">
-                1 GIẢI NHẤT
-              </div>
-              <div class="w-10 h-10 mx-auto my-0.5" id="legendIcon1"></div>
-              <div class="text-xs sm:text-sm font-black text-red-700 leading-tight">666,000</div>
-              <div class="text-[9px] font-extrabold text-neutral-800">CAT FOOD</div>
-            </div>
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
 
-            <div class="bg-gradient-to-b from-slate-100 to-slate-200 border-2 border-black rounded-xl p-1.5 sm:p-2 text-center relative shadow-sm">
-              <div class="bg-blue-600 text-white text-[10px] font-black rounded-md py-0.5 px-1 border border-black mb-1">
-                3 GIẢI NHÌ
-              </div>
-              <div class="w-10 h-10 mx-auto my-0.5" id="legendIcon2"></div>
-              <div class="text-xs sm:text-sm font-black text-blue-800 leading-tight">222,000</div>
-              <div class="text-[9px] font-extrabold text-neutral-800">CAT FOOD</div>
-            </div>
+    function showToast(msg) {
+      const toast = document.getElementById('globalToast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden', 'toast-popup');
+      void toast.offsetWidth;
+      toast.classList.add('toast-popup');
+    }
 
-            <div class="bg-gradient-to-b from-orange-100 to-orange-200 border-2 border-black rounded-xl p-1.5 sm:p-2 text-center relative shadow-sm">
-              <div class="bg-emerald-600 text-white text-[10px] font-black rounded-md py-0.5 px-1 border border-black mb-1">
-                5 GIẢI BA
-              </div>
-              <div class="w-10 h-10 mx-auto my-0.5" id="legendIcon3">
+    const topupModal = document.getElementById('topupModal');
+    const adminModal = document.getElementById('adminModal');
+
+    document.getElementById('openTopupBtn').addEventListener('click', () => {
+      topupModal.classList.remove('hidden');
+    });
+
+    document.getElementById('closeTopupModalBtn').addEventListener('click', () => {
+      topupModal.classList.add('hidden');
+    });
+
+    topupModal.addEventListener('click', (e) => {
+      if (e.target === topupModal) topupModal.classList.add('hidden');
+    });
+
+    function openAdminModal() {
+      document.getElementById('adminShopName').value = bioConfig.shopName;
+      document.getElementById('adminShopBio').value = bioConfig.shopBio;
+      document.getElementById('adminZaloUrl').value = bioConfig.zaloUrl;
+      document.getElementById('adminFbUrl').value = bioConfig.fbUrl;
+      document.getElementById('adminTiktokUrl').value = bioConfig.tiktokUrl;
+      document.getElementById('adminPricesText').value = bioConfig.prices
+        .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
+        .join('\n');
+
+      adminModal.classList.remove('hidden');
+    }
+
+    document.getElementById('closeAdminModalBtn').addEventListener('click', () => {
+      adminModal.classList.add('hidden');
+    });
+
+    document.getElementById('saveAdminSettingsBtn').addEventListener('click', () => {
+      bioConfig.shopName = document.getElementById('adminShopName').value.trim() || DEFAULT_BIO_CONFIG.shopName;
+      bioConfig.shopBio = document.getElementById('adminShopBio').value.trim() || DEFAULT_BIO_CONFIG.shopBio;
+      bioConfig.zaloUrl = normalizeZaloHref(document.getElementById('adminZaloUrl').value);
+      bioConfig.fbUrl = document.getElementById('adminFbUrl').value.trim() || TIKTOK_DEFAULT_URL;
+      bioConfig.tiktokUrl = document.getElementById('adminTiktokUrl').value.trim() || TIKTOK_DEFAULT_URL;
+
+      const rawLines = document.getElementById('adminPricesText').value.split('\n').map(l => l.trim()).filter(Boolean);
+      if (rawLines.length > 0) {
+        bioConfig.prices = rawLines.map(line => {
+          const parts = line.split('|').map(s => s.trim());
+          return {
+            pack: parts[0] || 'Gói Cat Food',
+            price: parts[1] || 'Liên hệ',
+            tag: parts[2] || ''
+          };
+        });
+      }
+
+      saveBioConfig();
+      adminModal.classList.add('hidden');
+      showToast('✅ Đã lưu thông tin Bio & Bảng giá!');
+    });
+
+    let secretTapCount = 0;
+    let secretTapTimer = null;
+
+    document.getElementById('secretBioAvatar').addEventListener('click', () => {
+      secretTapCount++;
+      clearTimeout(secretTapTimer);
+      secretTapTimer = setTimeout(() => {
+        secretTapCount = 0;
+      }, 2000);
+
+      if (secretTapCount >= 7) {
+        secretTapCount = 0;
+        openAdminModal();
+      }
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.altKey && (e.key === 'r' || e.key === 'R')) {
+        e.preventDefault();
+        openAdminModal();
+      }
+    });
+
+    window.addEventListener('load', () => {
+      loadBioConfig();
+    });
+  </script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Shop Cat Food, Cat Fruit, Vé Platinum, Battle Item & Orb - The Battle Cats</title>
+  <title>Shop Cat Food, Cat Fruit, Vé Platinum, Battle Item, Orb & Cat Eyes - The Battle Cats</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,7 +102,7 @@
   </div>
 
   <!-- =========================================================
-       MÀN HÌNH CHÍNH: TRANG LINK BIO (5 MỤC RIÊNG BIỆT)
+       MÀN HÌNH CHÍNH: TRANG LINK BIO (6 MỤC RIÊNG BIỆT)
        ========================================================= -->
   <section id="bioScreen" class="w-full max-w-md screen-active z-10">
     <div class="bc-box bg-amber-50 rounded-3xl overflow-hidden mb-4">
@@ -139,7 +139,7 @@
       </div>
     </div>
 
-    <!-- 5 MỤC RIÊNG BIỆT TRÊN TRANG CHÍNH -->
+    <!-- 6 MỤC RIÊNG BIỆT TRÊN TRANG CHÍNH -->
     <div class="space-y-3 mb-4">
       <!-- MỤC 1: NẠP CAT FOOD -->
       <button id="openCatFoodBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-amber-300 via-yellow-400 to-amber-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
@@ -252,6 +252,29 @@
           </div>
         </div>
         <div class="w-8 h-8 bg-black text-orange-200 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
+          ➜
+        </div>
+      </button>
+
+      <!-- MỤC 6: BÁN CAT EYES -->
+      <button id="openCatEyesBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-indigo-300 via-violet-400 to-indigo-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-white border-3 border-black rounded-xl flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
+            👁️
+          </div>
+          <div>
+            <div class="inline-block bg-black text-indigo-200 text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider mb-0.5">
+              Mục 6 • Nâng Cấp Level
+            </div>
+            <div class="text-base sm:text-lg font-black text-black leading-tight">
+              BÁN CAT EYES GIÁ RẺ
+            </div>
+            <div class="text-xs font-extrabold text-neutral-900 mt-0.5">
+              4 gói từ 5k – 50k (200 – 1666 Cat Eye)
+            </div>
+          </div>
+        </div>
+        <div class="w-8 h-8 bg-black text-indigo-200 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
           ➜
         </div>
       </button>
@@ -489,7 +512,49 @@
   </div>
 
   <!-- =========================================================
-       MODAL 6: BẢNG CÀI ĐẶT ADMIN BÍ MẬT (BẤM 7 LẦN LOGO)
+       MODAL 6: BẢNG GIÁ BÁN CAT EYES
+       ========================================================= -->
+  <div id="catEyesModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
+    <div class="bg-indigo-50 bc-box rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 relative screen-active">
+      <div class="flex items-center justify-between border-b-3 border-black pb-3 mb-3.5">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">👁️</span>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">MỤC 6: BÁN CAT EYES</h3>
+            <p class="text-[11px] font-extrabold text-indigo-900 mt-0.5">Mở giới hạn cấp độ mèo • Lên đơn nhanh</p>
+          </div>
+        </div>
+        <button id="closeCatEyesModalBtn" type="button" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
+          ✕
+        </button>
+      </div>
+
+      <div id="catEyesListContainer" class="space-y-2.5 mb-4"></div>
+
+      <div class="bg-indigo-200 border-3 border-black rounded-2xl p-3 text-center">
+        <div class="text-xs font-black text-neutral-900 uppercase mb-2 leading-snug">
+          👇 CHỌN KÊNH NHẮN TIN CHO AD ĐỂ LÊN ĐƠN 👇
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <a id="modalCatEyesZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>💬</span>
+            <span>Zalo</span>
+          </a>
+          <a id="modalCatEyesFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>📘</span>
+            <span>Facebook</span>
+          </a>
+          <a id="modalCatEyesTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>🎵</span>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 7: BẢNG CÀI ĐẶT ADMIN BÍ MẬT (BẤM 7 LẦN LOGO)
        ========================================================= -->
   <div id="adminModal" class="hidden fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-3">
     <div class="bg-neutral-900 text-white border-4 border-yellow-400 rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 shadow-2xl">
@@ -564,6 +629,13 @@
           <textarea id="adminOrbText" rows="3" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-orange-400 outline-none leading-relaxed"></textarea>
         </div>
 
+        <div>
+          <label class="block font-extrabold text-indigo-300 mb-1">
+            Mục 6 - Cat Eyes (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
+          </label>
+          <textarea id="adminCatEyesText" rows="4" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-indigo-400 outline-none leading-relaxed"></textarea>
+        </div>
+
         <button id="saveAdminSettingsBtn" type="button" class="w-full bg-yellow-400 text-black font-black text-sm py-3 rounded-2xl border-2 border-black shadow-lg active:translate-y-0.5">
           💾 LƯU CÀI ĐẶT
         </button>
@@ -572,7 +644,7 @@
   </div>
 
   <script>
-    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v7';
+    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v8';
     const ZALO_PHONE = '0357754073';
     const ZALO_DEFAULT_URL = `https://zalo.me/${ZALO_PHONE}`;
     const FACEBOOK_DEFAULT_URL = 'https://www.facebook.com/share/1FNR3V4ZDa/';
@@ -611,6 +683,12 @@
       orbs: [
         { pack: '99 Orb mỗi loại', price: '10.000đ', tag: 'Điều kiện: Có sẵn ít nhất 2 Orb cùng loại' },
         { pack: '88 Rương Orb & Orb trong rương', price: '10.000đ', tag: 'Điều kiện: Có sẵn ít nhất 2 Rương Orb hoặc 2 Orb trong rương cùng loại' }
+      ],
+      catEyes: [
+        { pack: '200 Cat Eye', price: '5.000đ', tag: 'Khởi đầu' },
+        { pack: '444 Cat Eye', price: '10.000đ', tag: 'Tiết kiệm' },
+        { pack: '888 Cat Eye', price: '20.000đ', tag: 'Phổ biến 🔥' },
+        { pack: '1666 Cat Eye', price: '50.000đ', tag: 'Siu nhiều 👁️' }
       ]
     };
 
@@ -620,7 +698,8 @@
       catFruits: DEFAULT_BIO_CONFIG.catFruits.map(p => ({ ...p })),
       platinums: DEFAULT_BIO_CONFIG.platinums.map(p => ({ ...p })),
       battleItems: DEFAULT_BIO_CONFIG.battleItems.map(p => ({ ...p })),
-      orbs: DEFAULT_BIO_CONFIG.orbs.map(p => ({ ...p }))
+      orbs: DEFAULT_BIO_CONFIG.orbs.map(p => ({ ...p })),
+      catEyes: DEFAULT_BIO_CONFIG.catEyes.map(p => ({ ...p }))
     };
 
     function normalizeZaloHref(val) {
@@ -655,7 +734,10 @@
               : DEFAULT_BIO_CONFIG.battleItems.map(p => ({ ...p })),
             orbs: Array.isArray(parsed.orbs) && parsed.orbs.length > 0
               ? parsed.orbs
-              : DEFAULT_BIO_CONFIG.orbs.map(p => ({ ...p }))
+              : DEFAULT_BIO_CONFIG.orbs.map(p => ({ ...p })),
+            catEyes: Array.isArray(parsed.catEyes) && parsed.catEyes.length > 0
+              ? parsed.catEyes
+              : DEFAULT_BIO_CONFIG.catEyes.map(p => ({ ...p }))
           };
         }
       } catch (e) {
@@ -701,7 +783,8 @@
         'modalCatFruitZaloBtn',
         'modalPlatinumZaloBtn',
         'modalBattleItemZaloBtn',
-        'modalOrbZaloBtn'
+        'modalOrbZaloBtn',
+        'modalCatEyesZaloBtn'
       ].forEach(id => {
         document.getElementById(id).href = zaloHref;
       });
@@ -711,7 +794,8 @@
         'modalCatFruitFacebookBtn',
         'modalPlatinumFacebookBtn',
         'modalBattleItemFacebookBtn',
-        'modalOrbFacebookBtn'
+        'modalOrbFacebookBtn',
+        'modalCatEyesFacebookBtn'
       ].forEach(id => {
         document.getElementById(id).href = fbHref;
       });
@@ -721,7 +805,8 @@
         'modalCatFruitTiktokBtn',
         'modalPlatinumTiktokBtn',
         'modalBattleItemTiktokBtn',
-        'modalOrbTiktokBtn'
+        'modalOrbTiktokBtn',
+        'modalCatEyesTiktokBtn'
       ].forEach(id => {
         document.getElementById(id).href = tiktokHref;
       });
@@ -749,6 +834,11 @@
       document.getElementById('orbListContainer').innerHTML = renderPriceRows(
         bioConfig.orbs,
         'bg-orange-100 text-orange-950 border-orange-400/50'
+      );
+
+      document.getElementById('catEyesListContainer').innerHTML = renderPriceRows(
+        bioConfig.catEyes,
+        'bg-indigo-100 text-indigo-950 border-indigo-400/50'
       );
     }
 
@@ -786,6 +876,7 @@
     bindModal('openPlatinumBtn', 'platinumModal', 'closePlatinumModalBtn');
     bindModal('openBattleItemBtn', 'battleItemModal', 'closeBattleItemModalBtn');
     bindModal('openOrbBtn', 'orbModal', 'closeOrbModalBtn');
+    bindModal('openCatEyesBtn', 'catEyesModal', 'closeCatEyesModalBtn');
 
     const adminModal = document.getElementById('adminModal');
 
@@ -808,6 +899,9 @@
         .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
         .join('\n');
       document.getElementById('adminOrbText').value = bioConfig.orbs
+        .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
+        .join('\n');
+      document.getElementById('adminCatEyesText').value = bioConfig.catEyes
         .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
         .join('\n');
 
@@ -852,6 +946,9 @@
 
       const parsedOrbs = parseLinesToItems(document.getElementById('adminOrbText').value, 'Gói Orb');
       if (parsedOrbs) bioConfig.orbs = parsedOrbs;
+
+      const parsedCatEyes = parseLinesToItems(document.getElementById('adminCatEyesText').value, 'Gói Cat Eye');
+      if (parsedCatEyes) bioConfig.catEyes = parsedCatEyes;
 
       saveBioConfig();
       adminModal.classList.add('hidden');

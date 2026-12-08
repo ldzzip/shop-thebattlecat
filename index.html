@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Shop Cat Food, Cat Fruit & Vé Platinum - The Battle Cats</title>
+  <title>Shop Cat Food, Cat Fruit, Vé Platinum, Battle Item & Orb - The Battle Cats</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,7 +102,7 @@
   </div>
 
   <!-- =========================================================
-       MÀN HÌNH CHÍNH: TRANG LINK BIO (3 MỤC RIÊNG BIỆT)
+       MÀN HÌNH CHÍNH: TRANG LINK BIO (5 MỤC RIÊNG BIỆT)
        ========================================================= -->
   <section id="bioScreen" class="w-full max-w-md screen-active z-10">
     <div class="bc-box bg-amber-50 rounded-3xl overflow-hidden mb-4">
@@ -139,7 +139,7 @@
       </div>
     </div>
 
-    <!-- 3 MỤC RIÊNG BIỆT TRÊN TRANG CHÍNH -->
+    <!-- 5 MỤC RIÊNG BIỆT TRÊN TRANG CHÍNH -->
     <div class="space-y-3 mb-4">
       <!-- MỤC 1: NẠP CAT FOOD -->
       <button id="openCatFoodBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-amber-300 via-yellow-400 to-amber-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
@@ -206,6 +206,52 @@
           </div>
         </div>
         <div class="w-8 h-8 bg-black text-cyan-200 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
+          ➜
+        </div>
+      </button>
+
+      <!-- MỤC 4: BÁN BATTLE ITEM -->
+      <button id="openBattleItemBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-emerald-300 via-green-400 to-emerald-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-white border-3 border-black rounded-xl flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
+            🎒
+          </div>
+          <div>
+            <div class="inline-block bg-black text-emerald-200 text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider mb-0.5">
+              Mục 4 • Full Battle Item
+            </div>
+            <div class="text-base sm:text-lg font-black text-black leading-tight">
+              BÁN BATTLE ITEM GIÁ RẺ
+            </div>
+            <div class="text-xs font-extrabold text-neutral-900 mt-0.5">
+              10k được 666 Item mỗi loại
+            </div>
+          </div>
+        </div>
+        <div class="w-8 h-8 bg-black text-emerald-200 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
+          ➜
+        </div>
+      </button>
+
+      <!-- MỤC 5: BÁN ORB & RƯƠNG ORB -->
+      <button id="openOrbBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-rose-300 via-orange-400 to-red-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-white border-3 border-black rounded-xl flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
+            🔮
+          </div>
+          <div>
+            <div class="inline-block bg-black text-orange-200 text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider mb-0.5">
+              Mục 5 • Talent Orb & Rương
+            </div>
+            <div class="text-base sm:text-lg font-black text-black leading-tight">
+              BÁN ORB & RƯƠNG ORB
+            </div>
+            <div class="text-xs font-extrabold text-neutral-900 mt-0.5">
+              10k: 99 Orb mỗi loại / 88 Rương Orb
+            </div>
+          </div>
+        </div>
+        <div class="w-8 h-8 bg-black text-orange-200 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
           ➜
         </div>
       </button>
@@ -359,7 +405,91 @@
   </div>
 
   <!-- =========================================================
-       MODAL 4: BẢNG CÀI ĐẶT ADMIN BÍ MẬT (BẤM 7 LẦN LOGO)
+       MODAL 4: BẢNG GIÁ BÁN BATTLE ITEM
+       ========================================================= -->
+  <div id="battleItemModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
+    <div class="bg-emerald-50 bc-box rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 relative screen-active">
+      <div class="flex items-center justify-between border-b-3 border-black pb-3 mb-3.5">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">🎒</span>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">MỤC 4: BÁN BATTLE ITEM</h3>
+            <p class="text-[11px] font-extrabold text-emerald-900 mt-0.5">Đủ các loại vật phẩm hỗ trợ trận đấu</p>
+          </div>
+        </div>
+        <button id="closeBattleItemModalBtn" type="button" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
+          ✕
+        </button>
+      </div>
+
+      <div id="battleItemListContainer" class="space-y-2.5 mb-4"></div>
+
+      <div class="bg-emerald-200 border-3 border-black rounded-2xl p-3 text-center">
+        <div class="text-xs font-black text-neutral-900 uppercase mb-2 leading-snug">
+          👇 CHỌN KÊNH NHẮN TIN CHO AD ĐỂ LÊN ĐƠN 👇
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <a id="modalBattleItemZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>💬</span>
+            <span>Zalo</span>
+          </a>
+          <a id="modalBattleItemFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>📘</span>
+            <span>Facebook</span>
+          </a>
+          <a id="modalBattleItemTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>🎵</span>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 5: BẢNG GIÁ BÁN ORB & RƯƠNG ORB
+       ========================================================= -->
+  <div id="orbModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
+    <div class="bg-orange-50 bc-box rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 relative screen-active">
+      <div class="flex items-center justify-between border-b-3 border-black pb-3 mb-3.5">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">🔮</span>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">MỤC 5: ORB & RƯƠNG ORB</h3>
+            <p class="text-[11px] font-extrabold text-orange-900 mt-0.5">Xem kỹ điều kiện có sẵn trước khi đặt</p>
+          </div>
+        </div>
+        <button id="closeOrbModalBtn" type="button" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
+          ✕
+        </button>
+      </div>
+
+      <div id="orbListContainer" class="space-y-2.5 mb-4"></div>
+
+      <div class="bg-orange-200 border-3 border-black rounded-2xl p-3 text-center">
+        <div class="text-xs font-black text-neutral-900 uppercase mb-2 leading-snug">
+          👇 CHỌN KÊNH NHẮN TIN CHO AD ĐỂ LÊN ĐƠN 👇
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <a id="modalOrbZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>💬</span>
+            <span>Zalo</span>
+          </a>
+          <a id="modalOrbFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>📘</span>
+            <span>Facebook</span>
+          </a>
+          <a id="modalOrbTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>🎵</span>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 6: BẢNG CÀI ĐẶT ADMIN BÍ MẬT (BẤM 7 LẦN LOGO)
        ========================================================= -->
   <div id="adminModal" class="hidden fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-3">
     <div class="bg-neutral-900 text-white border-4 border-yellow-400 rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 shadow-2xl">
@@ -420,6 +550,20 @@
           <textarea id="adminPlatinumText" rows="5" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-cyan-400 outline-none leading-relaxed"></textarea>
         </div>
 
+        <div>
+          <label class="block font-extrabold text-emerald-300 mb-1">
+            Mục 4 - Battle Item (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
+          </label>
+          <textarea id="adminBattleItemText" rows="3" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-emerald-400 outline-none leading-relaxed"></textarea>
+        </div>
+
+        <div>
+          <label class="block font-extrabold text-orange-300 mb-1">
+            Mục 5 - Orb & Rương Orb (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
+          </label>
+          <textarea id="adminOrbText" rows="3" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-orange-400 outline-none leading-relaxed"></textarea>
+        </div>
+
         <button id="saveAdminSettingsBtn" type="button" class="w-full bg-yellow-400 text-black font-black text-sm py-3 rounded-2xl border-2 border-black shadow-lg active:translate-y-0.5">
           💾 LƯU CÀI ĐẶT
         </button>
@@ -428,7 +572,7 @@
   </div>
 
   <script>
-    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v6';
+    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v7';
     const ZALO_PHONE = '0357754073';
     const ZALO_DEFAULT_URL = `https://zalo.me/${ZALO_PHONE}`;
     const FACEBOOK_DEFAULT_URL = 'https://www.facebook.com/share/1FNR3V4ZDa/';
@@ -460,6 +604,13 @@
         { pack: '88 Vé Platinum', price: '30.000đ', tag: 'Phổ biến 🔥' },
         { pack: '111 Vé Platinum', price: '40.000đ', tag: 'Ưu đãi' },
         { pack: '136 Vé Platinum', price: '50.000đ', tag: 'Siu hời 💎' }
+      ],
+      battleItems: [
+        { pack: '666 Item mỗi loại (Full Battle Item)', price: '10.000đ', tag: 'Đủ mọi loại Battle Item' }
+      ],
+      orbs: [
+        { pack: '99 Orb mỗi loại', price: '10.000đ', tag: 'Điều kiện: Có sẵn ít nhất 2 Orb cùng loại' },
+        { pack: '88 Rương Orb & Orb trong rương', price: '10.000đ', tag: 'Điều kiện: Có sẵn ít nhất 2 Rương Orb hoặc 2 Orb trong rương cùng loại' }
       ]
     };
 
@@ -467,7 +618,9 @@
       ...DEFAULT_BIO_CONFIG,
       prices: DEFAULT_BIO_CONFIG.prices.map(p => ({ ...p })),
       catFruits: DEFAULT_BIO_CONFIG.catFruits.map(p => ({ ...p })),
-      platinums: DEFAULT_BIO_CONFIG.platinums.map(p => ({ ...p }))
+      platinums: DEFAULT_BIO_CONFIG.platinums.map(p => ({ ...p })),
+      battleItems: DEFAULT_BIO_CONFIG.battleItems.map(p => ({ ...p })),
+      orbs: DEFAULT_BIO_CONFIG.orbs.map(p => ({ ...p }))
     };
 
     function normalizeZaloHref(val) {
@@ -496,7 +649,13 @@
               : DEFAULT_BIO_CONFIG.catFruits.map(p => ({ ...p })),
             platinums: Array.isArray(parsed.platinums) && parsed.platinums.length > 0
               ? parsed.platinums
-              : DEFAULT_BIO_CONFIG.platinums.map(p => ({ ...p }))
+              : DEFAULT_BIO_CONFIG.platinums.map(p => ({ ...p })),
+            battleItems: Array.isArray(parsed.battleItems) && parsed.battleItems.length > 0
+              ? parsed.battleItems
+              : DEFAULT_BIO_CONFIG.battleItems.map(p => ({ ...p })),
+            orbs: Array.isArray(parsed.orbs) && parsed.orbs.length > 0
+              ? parsed.orbs
+              : DEFAULT_BIO_CONFIG.orbs.map(p => ({ ...p }))
           };
         }
       } catch (e) {
@@ -519,7 +678,7 @@
         <div class="bg-white border-3 border-black rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-3 shadow-[0_3px_0_#000]">
           <div class="min-w-0">
             <div class="text-sm sm:text-[15px] font-black text-neutral-900 leading-snug">${escapeHtml(item.pack)}</div>
-            ${item.tag ? `<span class="inline-block ${badgeBgClass} text-[11px] font-black px-2.5 py-0.5 rounded-md border mt-1">${escapeHtml(item.tag)}</span>` : ''}
+            ${item.tag ? `<span class="inline-block ${badgeBgClass} text-[11px] font-black px-2.5 py-0.5 rounded-md border mt-1 leading-snug">${escapeHtml(item.tag)}</span>` : ''}
           </div>
           <div class="bg-red-600 text-white font-black text-sm sm:text-[15px] px-3.5 py-1.5 rounded-xl border-2 border-black flex-shrink-0 shadow-[0_2px_0_#000]">
             ${escapeHtml(item.price)}
@@ -536,13 +695,34 @@
       const fbHref = (bioConfig.fbUrl || '').trim() || FACEBOOK_DEFAULT_URL;
       const tiktokHref = (bioConfig.tiktokUrl || '').trim() || TIKTOK_DEFAULT_URL;
 
-      ['socialZaloLink', 'modalCatFoodZaloBtn', 'modalCatFruitZaloBtn', 'modalPlatinumZaloBtn'].forEach(id => {
+      [
+        'socialZaloLink',
+        'modalCatFoodZaloBtn',
+        'modalCatFruitZaloBtn',
+        'modalPlatinumZaloBtn',
+        'modalBattleItemZaloBtn',
+        'modalOrbZaloBtn'
+      ].forEach(id => {
         document.getElementById(id).href = zaloHref;
       });
-      ['socialFacebookLink', 'modalCatFoodFacebookBtn', 'modalCatFruitFacebookBtn', 'modalPlatinumFacebookBtn'].forEach(id => {
+      [
+        'socialFacebookLink',
+        'modalCatFoodFacebookBtn',
+        'modalCatFruitFacebookBtn',
+        'modalPlatinumFacebookBtn',
+        'modalBattleItemFacebookBtn',
+        'modalOrbFacebookBtn'
+      ].forEach(id => {
         document.getElementById(id).href = fbHref;
       });
-      ['socialTiktokLink', 'modalCatFoodTiktokBtn', 'modalCatFruitTiktokBtn', 'modalPlatinumTiktokBtn'].forEach(id => {
+      [
+        'socialTiktokLink',
+        'modalCatFoodTiktokBtn',
+        'modalCatFruitTiktokBtn',
+        'modalPlatinumTiktokBtn',
+        'modalBattleItemTiktokBtn',
+        'modalOrbTiktokBtn'
+      ].forEach(id => {
         document.getElementById(id).href = tiktokHref;
       });
 
@@ -559,6 +739,16 @@
       document.getElementById('platinumListContainer').innerHTML = renderPriceRows(
         bioConfig.platinums,
         'bg-sky-100 text-sky-950 border-sky-400/50'
+      );
+
+      document.getElementById('battleItemListContainer').innerHTML = renderPriceRows(
+        bioConfig.battleItems,
+        'bg-emerald-100 text-emerald-950 border-emerald-400/50'
+      );
+
+      document.getElementById('orbListContainer').innerHTML = renderPriceRows(
+        bioConfig.orbs,
+        'bg-orange-100 text-orange-950 border-orange-400/50'
       );
     }
 
@@ -578,46 +768,26 @@
       toast.classList.add('toast-popup');
     }
 
-    const catFoodModal = document.getElementById('catFoodModal');
-    const catFruitModal = document.getElementById('catFruitModal');
-    const platinumModal = document.getElementById('platinumModal');
+    function bindModal(openBtnId, modalId, closeBtnId) {
+      const modal = document.getElementById(modalId);
+      document.getElementById(openBtnId).addEventListener('click', () => {
+        modal.classList.remove('hidden');
+      });
+      document.getElementById(closeBtnId).addEventListener('click', () => {
+        modal.classList.add('hidden');
+      });
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.add('hidden');
+      });
+    }
+
+    bindModal('openCatFoodBtn', 'catFoodModal', 'closeCatFoodModalBtn');
+    bindModal('openCatFruitBtn', 'catFruitModal', 'closeCatFruitModalBtn');
+    bindModal('openPlatinumBtn', 'platinumModal', 'closePlatinumModalBtn');
+    bindModal('openBattleItemBtn', 'battleItemModal', 'closeBattleItemModalBtn');
+    bindModal('openOrbBtn', 'orbModal', 'closeOrbModalBtn');
+
     const adminModal = document.getElementById('adminModal');
-
-    document.getElementById('openCatFoodBtn').addEventListener('click', () => {
-      catFoodModal.classList.remove('hidden');
-    });
-
-    document.getElementById('closeCatFoodModalBtn').addEventListener('click', () => {
-      catFoodModal.classList.add('hidden');
-    });
-
-    catFoodModal.addEventListener('click', (e) => {
-      if (e.target === catFoodModal) catFoodModal.classList.add('hidden');
-    });
-
-    document.getElementById('openCatFruitBtn').addEventListener('click', () => {
-      catFruitModal.classList.remove('hidden');
-    });
-
-    document.getElementById('closeCatFruitModalBtn').addEventListener('click', () => {
-      catFruitModal.classList.add('hidden');
-    });
-
-    catFruitModal.addEventListener('click', (e) => {
-      if (e.target === catFruitModal) catFruitModal.classList.add('hidden');
-    });
-
-    document.getElementById('openPlatinumBtn').addEventListener('click', () => {
-      platinumModal.classList.remove('hidden');
-    });
-
-    document.getElementById('closePlatinumModalBtn').addEventListener('click', () => {
-      platinumModal.classList.add('hidden');
-    });
-
-    platinumModal.addEventListener('click', (e) => {
-      if (e.target === platinumModal) platinumModal.classList.add('hidden');
-    });
 
     function openAdminModal() {
       document.getElementById('adminShopName').value = bioConfig.shopName;
@@ -632,6 +802,12 @@
         .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
         .join('\n');
       document.getElementById('adminPlatinumText').value = bioConfig.platinums
+        .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
+        .join('\n');
+      document.getElementById('adminBattleItemText').value = bioConfig.battleItems
+        .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
+        .join('\n');
+      document.getElementById('adminOrbText').value = bioConfig.orbs
         .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
         .join('\n');
 
@@ -670,6 +846,12 @@
 
       const parsedPlatinums = parseLinesToItems(document.getElementById('adminPlatinumText').value, 'Vé Platinum');
       if (parsedPlatinums) bioConfig.platinums = parsedPlatinums;
+
+      const parsedBattleItems = parseLinesToItems(document.getElementById('adminBattleItemText').value, 'Battle Item');
+      if (parsedBattleItems) bioConfig.battleItems = parsedBattleItems;
+
+      const parsedOrbs = parseLinesToItems(document.getElementById('adminOrbText').value, 'Gói Orb');
+      if (parsedOrbs) bioConfig.orbs = parsedOrbs;
 
       saveBioConfig();
       adminModal.classList.add('hidden');

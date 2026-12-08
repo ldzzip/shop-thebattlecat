@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Shop Cat Food - The Battle Cats</title>
+  <title>Shop Cat Food, Cat Fruit & Vé Platinum - The Battle Cats</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,7 +102,7 @@
   </div>
 
   <!-- =========================================================
-       MÀN HÌNH CHÍNH: TRANG LINK BIO
+       MÀN HÌNH CHÍNH: TRANG LINK BIO (3 MỤC RIÊNG BIỆT)
        ========================================================= -->
   <section id="bioScreen" class="w-full max-w-md screen-active z-10">
     <div class="bc-box bg-amber-50 rounded-3xl overflow-hidden mb-4">
@@ -139,33 +139,73 @@
       </div>
     </div>
 
-    <div class="mb-4">
-      <button id="openTopupBtn" class="w-full bc-btn bg-gradient-to-b from-amber-300 via-yellow-400 to-amber-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
+    <!-- 3 MỤC RIÊNG BIỆT TRÊN TRANG CHÍNH -->
+    <div class="space-y-3 mb-4">
+      <!-- MỤC 1: NẠP CAT FOOD -->
+      <button id="openCatFoodBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-amber-300 via-yellow-400 to-amber-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
         <div class="flex items-center gap-3">
-          <div class="w-12 h-12 sm:w-14 sm:h-14 bg-white border-3 border-black rounded-xl flex items-center justify-center p-1.5 flex-shrink-0 shadow-sm">
-            <svg viewBox="0 0 64 64" class="w-full h-full">
-              <ellipse cx="32" cy="48" rx="24" ry="9" fill="#d97706" stroke="#000" stroke-width="4"/>
-              <rect x="8" y="20" width="48" height="28" fill="#fbbf24" stroke="#000" stroke-width="4"/>
-              <ellipse cx="32" cy="20" rx="24" ry="9" fill="#fde047" stroke="#000" stroke-width="4"/>
-              <path d="M21 31 L24 25 L28 30 Q32 29 36 30 L40 25 L43 31 Q45 36 42 40 Q32 43 22 40 Q19 36 21 31 Z" fill="#fff" stroke="#000" stroke-width="2.5"/>
-              <circle cx="28" cy="34" r="1.6" fill="#000"/>
-              <circle cx="36" cy="34" r="1.6" fill="#000"/>
-              <path d="M29.5 37 Q31 39 32 37 Q33 39 34.5 37" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/>
-            </svg>
+          <div class="w-12 h-12 bg-white border-3 border-black rounded-xl flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
+            🥫
           </div>
           <div>
             <div class="inline-block bg-black text-yellow-300 text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider mb-0.5">
-              ⚡ Nạp Siêu Tốc • Bảo Hành
+              Mục 1 • Nạp Siêu Tốc
             </div>
             <div class="text-base sm:text-lg font-black text-black leading-tight">
-              🥫 NẠP CAT FOOD GIÁ RẺ
+              NẠP CAT FOOD GIÁ RẺ
             </div>
             <div class="text-xs font-extrabold text-neutral-800 mt-0.5">
-              Xem bảng giá & Liên hệ Ad ngay
+              6 gói từ 5k – 100k • Bảo hành sạch
             </div>
           </div>
         </div>
         <div class="w-8 h-8 bg-black text-yellow-300 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
+          ➜
+        </div>
+      </button>
+
+      <!-- MỤC 2: BÁN CAT FRUIT KÈM ĐÁ -->
+      <button id="openCatFruitBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-purple-300 via-fuchsia-400 to-purple-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-white border-3 border-black rounded-xl flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
+            🍇
+          </div>
+          <div>
+            <div class="inline-block bg-black text-purple-200 text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider mb-0.5">
+              Mục 2 • Full Loại & Đá
+            </div>
+            <div class="text-base sm:text-lg font-black text-black leading-tight">
+              BÁN CAT FRUIT KÈM ĐÁ
+            </div>
+            <div class="text-xs font-extrabold text-neutral-900 mt-0.5">
+              4 gói từ 10k – 50k • Xem điều kiện & giá
+            </div>
+          </div>
+        </div>
+        <div class="w-8 h-8 bg-black text-purple-200 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
+          ➜
+        </div>
+      </button>
+
+      <!-- MỤC 3: BÁN VÉ PLATINUM -->
+      <button id="openPlatinumBtn" type="button" class="w-full bc-btn bg-gradient-to-b from-cyan-300 via-sky-400 to-blue-500 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between text-left">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-white border-3 border-black rounded-xl flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
+            🎟️
+          </div>
+          <div>
+            <div class="inline-block bg-black text-cyan-200 text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider mb-0.5">
+              Mục 3 • Platinum Ticket
+            </div>
+            <div class="text-base sm:text-lg font-black text-black leading-tight">
+              BÁN VÉ PLATINUM GIÁ RẺ
+            </div>
+            <div class="text-xs font-extrabold text-neutral-900 mt-0.5">
+              5 gói từ 10k – 50k (22 – 136 vé)
+            </div>
+          </div>
+        </div>
+        <div class="w-8 h-8 bg-black text-cyan-200 rounded-full flex items-center justify-center font-black text-sm flex-shrink-0">
           ➜
         </div>
       </button>
@@ -193,19 +233,19 @@
   </section>
 
   <!-- =========================================================
-       MODAL 1: BẢNG GIÁ NẠP CAT FOOD & LIÊN HỆ AD
+       MODAL 1: BẢNG GIÁ NẠP CAT FOOD
        ========================================================= -->
-  <div id="topupModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
+  <div id="catFoodModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
     <div class="bg-amber-50 bc-box rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 relative screen-active">
       <div class="flex items-center justify-between border-b-3 border-black pb-3 mb-3.5">
         <div class="flex items-center gap-2">
           <span class="text-2xl">🥫</span>
           <div>
-            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">BẢNG GIÁ NẠP CAT FOOD</h3>
+            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">MỤC 1: NẠP CAT FOOD</h3>
             <p class="text-[11px] font-extrabold text-amber-800 mt-0.5">Nạp sạch • An toàn • Không khóa acc</p>
           </div>
         </div>
-        <button id="closeTopupModalBtn" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
+        <button id="closeCatFoodModalBtn" type="button" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
           ✕
         </button>
       </div>
@@ -217,15 +257,15 @@
           👇 CHỌN KÊNH NHẮN TIN CHO AD ĐỂ LÊN ĐƠN 👇
         </div>
         <div class="grid grid-cols-3 gap-2">
-          <a id="modalZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+          <a id="modalCatFoodZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
             <span>💬</span>
             <span>Zalo</span>
           </a>
-          <a id="modalFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+          <a id="modalCatFoodFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
             <span>📘</span>
             <span>Facebook</span>
           </a>
-          <a id="modalTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+          <a id="modalCatFoodTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
             <span>🎵</span>
             <span>TikTok</span>
           </a>
@@ -235,7 +275,91 @@
   </div>
 
   <!-- =========================================================
-       MODAL 2: BẢNG CÀI ĐẶT ADMIN BÍ MẬT (BẤM 7 LẦN LOGO)
+       MODAL 2: BẢNG GIÁ BÁN CAT FRUIT KÈM ĐÁ
+       ========================================================= -->
+  <div id="catFruitModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
+    <div class="bg-purple-50 bc-box rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 relative screen-active">
+      <div class="flex items-center justify-between border-b-3 border-black pb-3 mb-3.5">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">🍇</span>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">MỤC 2: CAT FRUIT KÈM ĐÁ</h3>
+            <p class="text-[11px] font-extrabold text-purple-900 mt-0.5">Full loại • Hỗ trợ nhanh • Nhắn Ad báo gói</p>
+          </div>
+        </div>
+        <button id="closeCatFruitModalBtn" type="button" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
+          ✕
+        </button>
+      </div>
+
+      <div id="catFruitListContainer" class="space-y-2.5 mb-4"></div>
+
+      <div class="bg-purple-200 border-3 border-black rounded-2xl p-3 text-center">
+        <div class="text-xs font-black text-neutral-900 uppercase mb-2 leading-snug">
+          👇 CHỌN KÊNH NHẮN TIN CHO AD ĐỂ LÊN ĐƠN 👇
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <a id="modalCatFruitZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>💬</span>
+            <span>Zalo</span>
+          </a>
+          <a id="modalCatFruitFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>📘</span>
+            <span>Facebook</span>
+          </a>
+          <a id="modalCatFruitTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>🎵</span>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 3: BẢNG GIÁ BÁN VÉ PLATINUM
+       ========================================================= -->
+  <div id="platinumModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-xs z-40 flex items-center justify-center p-3">
+    <div class="bg-sky-50 bc-box rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 relative screen-active">
+      <div class="flex items-center justify-between border-b-3 border-black pb-3 mb-3.5">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">🎟️</span>
+          <div>
+            <h3 class="text-lg sm:text-xl font-black text-neutral-900 leading-none">MỤC 3: BÁN VÉ PLATINUM</h3>
+            <p class="text-[11px] font-extrabold text-sky-900 mt-0.5">Vé quay Uber chắc chắn • Lên đơn siêu tốc</p>
+          </div>
+        </div>
+        <button id="closePlatinumModalBtn" type="button" class="bc-box-sm bg-red-500 text-white w-8 h-8 rounded-xl font-black flex items-center justify-center active:translate-y-0.5">
+          ✕
+        </button>
+      </div>
+
+      <div id="platinumListContainer" class="space-y-2.5 mb-4"></div>
+
+      <div class="bg-sky-200 border-3 border-black rounded-2xl p-3 text-center">
+        <div class="text-xs font-black text-neutral-900 uppercase mb-2 leading-snug">
+          👇 CHỌN KÊNH NHẮN TIN CHO AD ĐỂ LÊN ĐƠN 👇
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <a id="modalPlatinumZaloBtn" href="https://zalo.me/0357754073" target="_blank" rel="noopener noreferrer" class="bc-btn bg-sky-500 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>💬</span>
+            <span>Zalo</span>
+          </a>
+          <a id="modalPlatinumFacebookBtn" href="https://www.facebook.com/share/1FNR3V4ZDa/" target="_blank" rel="noopener noreferrer" class="bc-btn bg-blue-600 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>📘</span>
+            <span>Facebook</span>
+          </a>
+          <a id="modalPlatinumTiktokBtn" href="https://www.tiktok.com/@shopthebattlecatreal?_r=1&_t=ZS-9Bzqpn6ozmH" target="_blank" rel="noopener noreferrer" class="bc-btn bg-neutral-900 text-white font-black text-xs py-2.5 px-2 rounded-xl flex items-center justify-center gap-1">
+            <span>🎵</span>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 4: BẢNG CÀI ĐẶT ADMIN BÍ MẬT (BẤM 7 LẦN LOGO)
        ========================================================= -->
   <div id="adminModal" class="hidden fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-3">
     <div class="bg-neutral-900 text-white border-4 border-yellow-400 rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto p-4 sm:p-5 shadow-2xl">
@@ -244,7 +368,7 @@
           <span>⚙️</span>
           <span>CÀI ĐẶT ADMIN (CHỦ SHOP)</span>
         </h3>
-        <button id="closeAdminModalBtn" class="bg-neutral-700 hover:bg-neutral-600 text-white w-8 h-8 rounded-xl font-black">
+        <button id="closeAdminModalBtn" type="button" class="bg-neutral-700 hover:bg-neutral-600 text-white w-8 h-8 rounded-xl font-black">
           ✕
         </button>
       </div>
@@ -277,12 +401,26 @@
 
         <div>
           <label class="block font-extrabold text-amber-300 mb-1">
-            Bảng giá nạp (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
+            Mục 1 - Nạp Cat Food (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
           </label>
-          <textarea id="adminPricesText" rows="6" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-amber-400 outline-none leading-relaxed"></textarea>
+          <textarea id="adminPricesText" rows="5" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-amber-400 outline-none leading-relaxed"></textarea>
         </div>
 
-        <button id="saveAdminSettingsBtn" class="w-full bg-yellow-400 text-black font-black text-sm py-3 rounded-2xl border-2 border-black shadow-lg active:translate-y-0.5">
+        <div>
+          <label class="block font-extrabold text-purple-300 mb-1">
+            Mục 2 - Cat Fruit kèm đá (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
+          </label>
+          <textarea id="adminCatFruitText" rows="4" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-purple-400 outline-none leading-relaxed"></textarea>
+        </div>
+
+        <div>
+          <label class="block font-extrabold text-cyan-300 mb-1">
+            Mục 3 - Vé Platinum (Mỗi dòng: Tên gói | Giá tiền | Ghi chú):
+          </label>
+          <textarea id="adminPlatinumText" rows="5" class="w-full bg-neutral-800 border-2 border-neutral-600 rounded-xl px-3 py-2 text-white font-bold focus:border-cyan-400 outline-none leading-relaxed"></textarea>
+        </div>
+
+        <button id="saveAdminSettingsBtn" type="button" class="w-full bg-yellow-400 text-black font-black text-sm py-3 rounded-2xl border-2 border-black shadow-lg active:translate-y-0.5">
           💾 LƯU CÀI ĐẶT
         </button>
       </div>
@@ -290,7 +428,7 @@
   </div>
 
   <script>
-    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v3';
+    const BIO_CONFIG_KEY = 'bc_bio_shop_config_v6';
     const ZALO_PHONE = '0357754073';
     const ZALO_DEFAULT_URL = `https://zalo.me/${ZALO_PHONE}`;
     const FACEBOOK_DEFAULT_URL = 'https://www.facebook.com/share/1FNR3V4ZDa/';
@@ -309,12 +447,27 @@
         { pack: 'Gói 222k Cat Food', price: '20.000đ', tag: 'ưu đãi' },
         { pack: 'Gói 666k cat Food', price: '50.000đ', tag: 'siu rẻ' },
         { pack: '1111k Cat Food + 99tr XP', price: '100.000đ', tag: 'VIP 👑' }
+      ],
+      catFruits: [
+        { pack: '300 Cat Fruit kèm đá full loại (điều kiện đã mở màn lấy Cat Fruit)', price: '10.000đ', tag: 'Điều kiện: Đã mở màn lấy Cat Fruit' },
+        { pack: '444 Cat Fruit kèm đá full loại', price: '15.000đ', tag: 'Full loại' },
+        { pack: '777 Cat Fruit', price: '20.000đ', tag: 'Số lượng lớn' },
+        { pack: '998 Cat Fruit kèm đá', price: '50.000đ', tag: 'Kèm đá' }
+      ],
+      platinums: [
+        { pack: '22 Vé Platinum', price: '10.000đ', tag: 'Khởi đầu' },
+        { pack: '55 Vé Platinum', price: '20.000đ', tag: 'Tiết kiệm' },
+        { pack: '88 Vé Platinum', price: '30.000đ', tag: 'Phổ biến 🔥' },
+        { pack: '111 Vé Platinum', price: '40.000đ', tag: 'Ưu đãi' },
+        { pack: '136 Vé Platinum', price: '50.000đ', tag: 'Siu hời 💎' }
       ]
     };
 
     let bioConfig = {
       ...DEFAULT_BIO_CONFIG,
-      prices: DEFAULT_BIO_CONFIG.prices.map(p => ({ ...p }))
+      prices: DEFAULT_BIO_CONFIG.prices.map(p => ({ ...p })),
+      catFruits: DEFAULT_BIO_CONFIG.catFruits.map(p => ({ ...p })),
+      platinums: DEFAULT_BIO_CONFIG.platinums.map(p => ({ ...p }))
     };
 
     function normalizeZaloHref(val) {
@@ -337,7 +490,13 @@
             ...parsed,
             prices: Array.isArray(parsed.prices) && parsed.prices.length > 0
               ? parsed.prices
-              : DEFAULT_BIO_CONFIG.prices.map(p => ({ ...p }))
+              : DEFAULT_BIO_CONFIG.prices.map(p => ({ ...p })),
+            catFruits: Array.isArray(parsed.catFruits) && parsed.catFruits.length > 0
+              ? parsed.catFruits
+              : DEFAULT_BIO_CONFIG.catFruits.map(p => ({ ...p })),
+            platinums: Array.isArray(parsed.platinums) && parsed.platinums.length > 0
+              ? parsed.platinums
+              : DEFAULT_BIO_CONFIG.platinums.map(p => ({ ...p }))
           };
         }
       } catch (e) {
@@ -355,6 +514,20 @@
       applyBioConfigToUI();
     }
 
+    function renderPriceRows(items, badgeBgClass = 'bg-amber-200 text-amber-950 border-amber-500/50') {
+      return items.map(item => `
+        <div class="bg-white border-3 border-black rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-3 shadow-[0_3px_0_#000]">
+          <div class="min-w-0">
+            <div class="text-sm sm:text-[15px] font-black text-neutral-900 leading-snug">${escapeHtml(item.pack)}</div>
+            ${item.tag ? `<span class="inline-block ${badgeBgClass} text-[11px] font-black px-2.5 py-0.5 rounded-md border mt-1">${escapeHtml(item.tag)}</span>` : ''}
+          </div>
+          <div class="bg-red-600 text-white font-black text-sm sm:text-[15px] px-3.5 py-1.5 rounded-xl border-2 border-black flex-shrink-0 shadow-[0_2px_0_#000]">
+            ${escapeHtml(item.price)}
+          </div>
+        </div>
+      `).join('');
+    }
+
     function applyBioConfigToUI() {
       document.getElementById('displayShopName').textContent = bioConfig.shopName;
       document.getElementById('displayShopBio').textContent = bioConfig.shopBio;
@@ -363,28 +536,30 @@
       const fbHref = (bioConfig.fbUrl || '').trim() || FACEBOOK_DEFAULT_URL;
       const tiktokHref = (bioConfig.tiktokUrl || '').trim() || TIKTOK_DEFAULT_URL;
 
-      ['socialZaloLink', 'modalZaloBtn'].forEach(id => {
+      ['socialZaloLink', 'modalCatFoodZaloBtn', 'modalCatFruitZaloBtn', 'modalPlatinumZaloBtn'].forEach(id => {
         document.getElementById(id).href = zaloHref;
       });
-      ['socialFacebookLink', 'modalFacebookBtn'].forEach(id => {
+      ['socialFacebookLink', 'modalCatFoodFacebookBtn', 'modalCatFruitFacebookBtn', 'modalPlatinumFacebookBtn'].forEach(id => {
         document.getElementById(id).href = fbHref;
       });
-      ['socialTiktokLink', 'modalTiktokBtn'].forEach(id => {
+      ['socialTiktokLink', 'modalCatFoodTiktokBtn', 'modalCatFruitTiktokBtn', 'modalPlatinumTiktokBtn'].forEach(id => {
         document.getElementById(id).href = tiktokHref;
       });
 
-      const listContainer = document.getElementById('priceListContainer');
-      listContainer.innerHTML = bioConfig.prices.map(item => `
-        <div class="bg-white border-3 border-black rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-3 shadow-[0_3px_0_#000]">
-          <div class="min-w-0">
-            <div class="text-sm sm:text-[15px] font-black text-neutral-900 leading-snug">${escapeHtml(item.pack)}</div>
-            ${item.tag ? `<span class="inline-block bg-amber-200 text-amber-950 text-[11px] font-black px-2.5 py-0.5 rounded-md border border-amber-500/50 mt-1">${escapeHtml(item.tag)}</span>` : ''}
-          </div>
-          <div class="bg-red-600 text-white font-black text-sm sm:text-[15px] px-3.5 py-1.5 rounded-xl border-2 border-black flex-shrink-0 shadow-[0_2px_0_#000]">
-            ${escapeHtml(item.price)}
-          </div>
-        </div>
-      `).join('');
+      document.getElementById('priceListContainer').innerHTML = renderPriceRows(
+        bioConfig.prices,
+        'bg-amber-200 text-amber-950 border-amber-500/50'
+      );
+
+      document.getElementById('catFruitListContainer').innerHTML = renderPriceRows(
+        bioConfig.catFruits,
+        'bg-purple-100 text-purple-950 border-purple-400/50'
+      );
+
+      document.getElementById('platinumListContainer').innerHTML = renderPriceRows(
+        bioConfig.platinums,
+        'bg-sky-100 text-sky-950 border-sky-400/50'
+      );
     }
 
     function escapeHtml(str) {
@@ -403,19 +578,45 @@
       toast.classList.add('toast-popup');
     }
 
-    const topupModal = document.getElementById('topupModal');
+    const catFoodModal = document.getElementById('catFoodModal');
+    const catFruitModal = document.getElementById('catFruitModal');
+    const platinumModal = document.getElementById('platinumModal');
     const adminModal = document.getElementById('adminModal');
 
-    document.getElementById('openTopupBtn').addEventListener('click', () => {
-      topupModal.classList.remove('hidden');
+    document.getElementById('openCatFoodBtn').addEventListener('click', () => {
+      catFoodModal.classList.remove('hidden');
     });
 
-    document.getElementById('closeTopupModalBtn').addEventListener('click', () => {
-      topupModal.classList.add('hidden');
+    document.getElementById('closeCatFoodModalBtn').addEventListener('click', () => {
+      catFoodModal.classList.add('hidden');
     });
 
-    topupModal.addEventListener('click', (e) => {
-      if (e.target === topupModal) topupModal.classList.add('hidden');
+    catFoodModal.addEventListener('click', (e) => {
+      if (e.target === catFoodModal) catFoodModal.classList.add('hidden');
+    });
+
+    document.getElementById('openCatFruitBtn').addEventListener('click', () => {
+      catFruitModal.classList.remove('hidden');
+    });
+
+    document.getElementById('closeCatFruitModalBtn').addEventListener('click', () => {
+      catFruitModal.classList.add('hidden');
+    });
+
+    catFruitModal.addEventListener('click', (e) => {
+      if (e.target === catFruitModal) catFruitModal.classList.add('hidden');
+    });
+
+    document.getElementById('openPlatinumBtn').addEventListener('click', () => {
+      platinumModal.classList.remove('hidden');
+    });
+
+    document.getElementById('closePlatinumModalBtn').addEventListener('click', () => {
+      platinumModal.classList.add('hidden');
+    });
+
+    platinumModal.addEventListener('click', (e) => {
+      if (e.target === platinumModal) platinumModal.classList.add('hidden');
     });
 
     function openAdminModal() {
@@ -427,6 +628,12 @@
       document.getElementById('adminPricesText').value = bioConfig.prices
         .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
         .join('\n');
+      document.getElementById('adminCatFruitText').value = bioConfig.catFruits
+        .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
+        .join('\n');
+      document.getElementById('adminPlatinumText').value = bioConfig.platinums
+        .map(p => `${p.pack} | ${p.price} | ${p.tag || ''}`)
+        .join('\n');
 
       adminModal.classList.remove('hidden');
     }
@@ -435,6 +642,19 @@
       adminModal.classList.add('hidden');
     });
 
+    function parseLinesToItems(text, fallbackPack) {
+      const rawLines = (text || '').split('\n').map(l => l.trim()).filter(Boolean);
+      if (rawLines.length === 0) return null;
+      return rawLines.map(line => {
+        const parts = line.split('|').map(s => s.trim());
+        return {
+          pack: parts[0] || fallbackPack,
+          price: parts[1] || 'Liên hệ',
+          tag: parts[2] || ''
+        };
+      });
+    }
+
     document.getElementById('saveAdminSettingsBtn').addEventListener('click', () => {
       bioConfig.shopName = document.getElementById('adminShopName').value.trim() || DEFAULT_BIO_CONFIG.shopName;
       bioConfig.shopBio = document.getElementById('adminShopBio').value.trim() || DEFAULT_BIO_CONFIG.shopBio;
@@ -442,17 +662,14 @@
       bioConfig.fbUrl = document.getElementById('adminFbUrl').value.trim() || FACEBOOK_DEFAULT_URL;
       bioConfig.tiktokUrl = document.getElementById('adminTiktokUrl').value.trim() || TIKTOK_DEFAULT_URL;
 
-      const rawLines = document.getElementById('adminPricesText').value.split('\n').map(l => l.trim()).filter(Boolean);
-      if (rawLines.length > 0) {
-        bioConfig.prices = rawLines.map(line => {
-          const parts = line.split('|').map(s => s.trim());
-          return {
-            pack: parts[0] || 'Gói Cat Food',
-            price: parts[1] || 'Liên hệ',
-            tag: parts[2] || ''
-          };
-        });
-      }
+      const parsedPrices = parseLinesToItems(document.getElementById('adminPricesText').value, 'Gói Cat Food');
+      if (parsedPrices) bioConfig.prices = parsedPrices;
+
+      const parsedFruits = parseLinesToItems(document.getElementById('adminCatFruitText').value, 'Gói Cat Fruit');
+      if (parsedFruits) bioConfig.catFruits = parsedFruits;
+
+      const parsedPlatinums = parseLinesToItems(document.getElementById('adminPlatinumText').value, 'Vé Platinum');
+      if (parsedPlatinums) bioConfig.platinums = parsedPlatinums;
 
       saveBioConfig();
       adminModal.classList.add('hidden');
